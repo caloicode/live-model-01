@@ -1,26 +1,36 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+/* OVERLAY UI */
+.overlay {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  max-width: 380px;
+  padding: 15px 20px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(8px);
+  border-radius: 10px;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.5;
+  z-index: 10;
 }
 
-html,
-body {
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
-  background: #000;
+.overlay h1 {
+  margin-bottom: 8px;
+  font-size: 22px;
+  font-weight: 700;
 }
 
-body {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-    sans-serif;
+.overlay h2 {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: 600;
 }
 
-/* Canvas takes full screen */
-.webgl {
-  position: fixed;
-  top: 0;
-  left: 0;
-  outline: none;
+.overlay ul {
+  margin-top: 5px;
+  padding-left: 18px;
+}
+
+.overlay li {
+  margin-bottom: 6px;
 }

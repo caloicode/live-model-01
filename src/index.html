@@ -1,13 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>3D Project</title>
-    <link rel="stylesheet" href="./style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Project</title>
+  <link rel="stylesheet" href="./style.css" />
 </head>
+
 <body>
-    <canvas class="webgl"></canvas>
-    <script type="module" src="./script.js"></script>
+
+  <!-- UI OVERLAY -->
+  <div class="overlay">
+    <h1>Test Live Model</h1>
+    <h2>Project Information</h2>
+    <ul>
+      <li>Project: A Propsed 5-Storey Mixed-Use Building</li>
+      <li>Location: Daro, Dumaguete City</li>
+    </ul>
+    <br>
+    <h2>Abstract</h2>
+    <p>
+      This is a study of how we can host our 3D models online without relying on the 3D Warehouse.
+      The goal is to reduce modeling time and improve visualization directly on the web.
+      This is just an early prototype — several functions are still being explored and developed.
+    </p>
+    <br>
+    <h2>Future Applications</h2>
+    <ul>
+      <li>Interactive 3D walkthroughs for clients or stakeholders</li>
+      <li>Sending builders a live model link during construction</li>
+      <li>Real-time site instructions with 3D references</li>
+      <li>Material, furniture, or layout option switching</li>
+      <li>Animated construction sequencing</li>
+      <li>Embedding 3D models inside construction apps (Primea One, EZtimator, etc.)</li>
+      <li>Using 3D for client approvals instead of PDFs</li>
+      <li>Live 3D Sun Path</li>
+    </ul>
+  </div>
+
+  <!-- 3D Canvas -->
+  <canvas class="webgl"></canvas>
+
+  <script type="module" src="./script.js"></script>
 </body>
+
 </html>
